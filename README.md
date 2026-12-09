@@ -4,7 +4,7 @@ A custom dark blue theme for [SpoTUI](https://spotui.root.sx/), inspired by the 
 
 ## Preview
 
-![Windows XP Bliss](https://i.postimg.cc/Gh232N4X/winxp.png)
+![Windows XP Bliss](https://img.ge/i/TlYGJ0.png)
 
 ## Features
 
