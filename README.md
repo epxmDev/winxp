@@ -1,33 +1,45 @@
-# Windows XP Bliss — SpoTUI Theme
+# Windows XP Bliss
 
-A custom pastel-blue theme preset inspired by the Windows XP “Bliss” desktop aesthetic.
+A custom dark blue theme for [SpoTUI](https://spotui.root.sx/), inspired by the classic Windows XP aesthetic.
+
+## Preview
+
+![Windows XP Bliss](https://i.postimg.cc/Gh232N4X/winxp.png)
+
+## Features
+
+- Dark navy blue color palette
+- Custom wallpaper
+- Retro progress bar
+- Light blue visualizer
+- Custom lyrics colors
+- Transparent panel background
+- Minimal interface
+
+## Color Palette
+
+| Element | Color |
+|---|---|
+| Background | `#0F1C2E` |
+| Hover / Progress background | `#1A2F4A` |
+| Borders | `#3A5F8A` |
+| Main text | `#E8F1FF` |
+| Accent | `#7EC8FF` |
+| Lyrics active | `#FFFFFF` |
+| Lyrics inactive | `#A8C8E8` |
+| Lyrics near | `#D0E6FF` |
+
+## Installation
+
+1. Open the [SpoTUI Theme Browser](https://spotui.root.sx/browser).
+2. Find or import the Windows XP Bliss theme.
+3. Apply the theme using SpoTUI.
+
+## Wallpaper
+
+[View wallpaper](https://w.wallhaven.cc/full/n6/wallhaven-n622g6.jpg)
 
 ## Credits
 
-- **SpoTUI:** created and maintained by **SkenS (SkenSMasteR)**.
-  - Official repository: https://github.com/SkenSMasteR/SpoTUI
-  - Official website and theme browser: https://spotui.root.sx/
-  - Documentation: https://spotui.root.sx/
-- **Theme preset and color configuration:** epxmdev.
-- **Wallpaper:** hosted by Wallhaven — https://wallhaven.cc/w/rqp3r7  
-  Direct image: https://w.wallhaven.cc/full/rq/wallhaven-rqp3r7.jpg
-
-## About
-
-This repository contains a user-created SpoTUI theme configuration. It is not the official SpoTUI project and is not affiliated with or endorsed by the SpoTUI developers.
-
-SpoTUI is a terminal-inspired interface for Spotify built for Spicetify. Please visit the official SpoTUI repository for its source code, installation instructions, license, and project-specific contribution information.
-
-## Theme commands
-
-The individual SpoTUI commands used by this preset are listed in [`commands.txt`](./commands.txt). The theme metadata is in [`theme.json`](./theme.json).
-
-## Wallpaper and third-party rights
-
-The wallpaper is linked from Wallhaven and remains the property of its respective creator/rightsholder. This repository does not claim ownership of the wallpaper. Please check the original Wallhaven page for the uploader's attribution and usage terms.
-
-## Links
-
-- SpoTUI by SkenS: https://github.com/SkenSMasteR/SpoTUI
-- SpoTUI theme browser: https://spotui.root.sx/browser
-- Wallpaper source: https://wallhaven.cc/w/rqp3r7
+- Theme creator: **epxmdev**
+- Made for [SpoTUI](https://github.com/SkenSMasteR/SpoTUI)
