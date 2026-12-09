@@ -1,0 +1,18 @@
+{
+  "id": "V2luZG93cyBYUCBCbGlzcw==",
+  "name": "Windows XP Bliss",
+  "screenshot_url": "",
+  "commands": [
+    "tui -wp https://w.wallhaven.cc/full/rq/wallhaven-rqp3r7.jpg -o 0.5",
+    "tui -bar -bg #DCEEFF -border #82BCE8 -text #397FB8",
+    "tui -progress -bg #DCEEFF -fg #6AADE0",
+    "tui -inputs -bg #EFF6FC -bg-hover #DCEEFF -text #173B59 -border #A9D6F5",
+    "tui -ly -cp -active #397FB8 -inactive #A9C8DE -near #82BCE8",
+    "tui -l on",
+    "tui -l -a on",
+    "tui -viz -color #82BCE8"
+  ],
+  "author": "epxmdev",
+  "author_github": "epxmdev",
+  "created_at": 1796839779.533265
+}
